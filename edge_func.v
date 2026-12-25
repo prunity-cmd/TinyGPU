@@ -15,7 +15,7 @@ assign dx1 = x1-x0;
 assign dy1 = y1-y0;
 assign dxp = px-x0;
 assign dyp = py - y0;
-assign edge = (dxp*dy1)-(dyp-dx1);
+assign edge = (dxp*dy1)-(dyp*dx1);
 endmodule
 
 
